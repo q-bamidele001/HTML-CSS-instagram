@@ -1,0 +1,293 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    border: 5px solid gray;
+    border-radius: 10px;
+    width: 270px;
+    height: 500px;
+    margin: auto;
+    position: relative;
+    top: 150px;
+    bottom: 0;
+}
+footer{
+    background-color: gray;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    color: white;
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 0 0 5px 5px;
+}
+footer button{
+    border: none;
+    background-color: transparent;
+    color: whitesmoke;
+}
+.option-1{
+    width: 100%;
+    height: 466px;
+    background-color: black;
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    border-radius: 5px 5px 0 0;
+    display: flex;
+    flex-direction: column;
+    overflow-y: scroll;
+}
+.option-1::-webkit-scrollbar{
+    display: none;
+}
+.option-2{
+    width: 100%;
+    height: 466px;
+    background-color: peru;
+    display: none;
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    border-radius: 5px 5px 0 0;
+    overflow-y: scroll;
+}
+.option-2::-webkit-scrollbar{
+    display: none;
+}
+.option-3{
+    width: 100%;
+    height: 466px;
+    background-color: blueviolet;
+    display: none;
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    border-radius: 5px 5px 0 0;
+}
+.option-4{
+    width: 100%;
+    height: 466px;
+    background-color: green;
+    display: none;
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    border-radius: 5px 5px 0 0;
+}
+.option-5{
+    width: 100%;
+    height: 466px;
+    background-color: pink;
+    display: none;
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    border-radius: 5px 5px 0 0;
+}
+.insta2:focus .option-2{
+    display: block;
+    z-index: 1;
+}
+.insta3:focus .option-3{
+    display: block;
+    z-index: 1;
+}
+.insta4:focus .option-4{
+    display: block;
+    z-index: 1;
+}
+.insta5:focus .option-5{
+    display: block;
+    z-index: 1;
+}
+.time{
+    width: 100%;
+    height: 35px;
+    border-radius: 6px 6px 0 0;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    position: sticky;
+    top: 0;
+}
+.time1{
+    width: 100%;
+    height: 40px;
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.time2{
+    width: 100%;
+    height: 70px;
+    /* background-color: pink; */
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-left: 7px;
+    border-bottom: 1px solid dimgray;
+}
+.t1ime{
+    display: flex;
+    flex-direction: column;
+}
+#time21{
+    width: 55px;
+    height: 55px;
+    border-radius: 50px;
+    background-image: url(images/asake.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.t2ime{
+    display: flex;
+    flex-direction: column;
+}
+#time22{
+    width: 55px;
+    height: 55px;
+    border-radius: 50px;
+    background-image: url(images/college2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 2px solid orangered;
+}
+.t3ime{
+    display: flex;
+    flex-direction: column;
+}
+#time23{
+    width: 55px;
+    height: 55px;
+    border-radius: 50px;
+    background-image: url(images/Arsenalllll.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 2px solid orangered;
+}
+#time24{
+    width: 55px;
+    height: 55px;
+    border-radius: 50px;
+    background-image: url(images/trumppp.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 2px solid orangered;
+}
+.time3{
+    width: 100%;
+    height: 40px;
+    /* background-color: palegreen; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 5px;
+    padding-right: 10px;
+}
+.ti1me{
+    display: flex;
+    gap: 4px;
+}
+.time31{
+    width: 32px;
+    height: 32px;
+    border-radius: 50px;
+    background-image: url(images/Arsenalllll.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#time31{
+    padding-top: 5px;
+}
+.time4{
+    width: 100%;
+    height: 400px;
+    background-image: url(images/haverttt.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.time5{
+    width: 100%;
+    height: 30px;
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 17px;
+}
+#time5{
+    display: flex;
+    gap: 10px;
+}
+.time6{
+    display: flex;
+    flex-direction: column;
+    align-items: first baseline;
+    padding-left: 10px;
+    padding-bottom: 5px;
+}
+.time7{
+    width: 100%;
+    height: 40px;
+    /* background-color: palegreen; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 5px;
+    padding-right: 10px;
+}
+.tim7e{
+    display: flex;
+    gap: 4px;
+}
+.time71{
+    width: 32px;
+    height: 32px;
+    border-radius: 50px;
+    background-image: url(images/college2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#time71{
+    padding-top: 5px;
+}
+.time8{
+    width: 100%;
+    height: 300px;
+    background-image: url(images/college2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.time9{
+    width: 100%;
+    height: 30px;
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 17px;
+}
+#time9{
+    display: flex;
+    gap: 10px;
+}
+.time10{
+    display: flex;
+    flex-direction: column;
+    align-items: first baseline;
+    padding-left: 10px;
+    padding-bottom: 5px;
+}
+
